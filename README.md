@@ -13,6 +13,7 @@ Sign language is one of my native languages, so accessibility isn't a checklist 
 | Project | What it is |
 |---|---|
 | [Portfolio](https://hannastiekolnikova.github.io) | Case studies: Klar, Reroute and Trust Kit |
+| [Trust Kit](https://hannastiekolnikova.github.io/trust-kit/) | Accessible React components for AI interfaces, all colours WCAG 2.2 AA |
 | [contrast-check](https://github.com/hannastiekolnikova/contrast-check) | Python tool that checks colour contrast against WCAG 2.2 and suggests fixes |
 | [Accessible AI Design Trends 2027](https://www.behance.net/gallery/260122853/Accessible-AI-Design-Trends-2027) | A field guide to AI interfaces that work for everyone (Behance) |
 
